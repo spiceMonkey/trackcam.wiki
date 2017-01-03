@@ -11,6 +11,12 @@ I am providing step-by-step guidelines on building a smart camera that can track
 * Operating System: Raspbian Jessie (Kernel Version 4.4) is used in this project
 * Programming Language: Python 3.4.2 (the default python3 that comes along with the Raspbian version I use)
 
+## Software Configurations
+1. Install virtual environment:
+I strongly recommend setting up an individual virtual python environment for each project. With separate virtual environment, you can independently manage project libraries and dependencies and thus avoid a lot of potential issues. To setup virtual environment, you need to first install the virtualenv tool using pip.
+'sudo pip3 install virtualenv virtualenvwrapper'
+
+
 
 
 
