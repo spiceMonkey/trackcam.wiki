@@ -14,7 +14,7 @@ I am providing step-by-step guidelines on building a smart camera that can track
 ## Software Configurations
 1. Install virtual environment:
 I strongly recommend setting up an individual virtual python environment for each project. With separate virtual environment, you can independently manage project libraries and dependencies and thus avoid a lot of potential issues. To setup virtual environment, you need to first install the virtualenv tool using pip.
-'sudo pip3 install virtualenv virtualenvwrapper'
+`sudo pip3 install virtualenv virtualenvwrapper`
 
 
 
