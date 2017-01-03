@@ -1,5 +1,5 @@
 # Welcome to the trackcam wiki!
-I am providing step-by-step guidelines on building a smart camera that can tracks objects. The camera is mounted on a mini pan-tilt base to support the mechanical tracking. A computing module takes in video streams from the camera and implements computer vision algorithms to identify and track objects through the servos on the pan-tilt base. A motor driver board is probably also needed between the computing module and the servos.
+I am providing step-by-step guidelines on building a smart camera that can tracks objects. The camera is mounted on a mini pan-tilt base to support the mechanical tracking. A computing module streams in video from the camera and implements some computer vision algorithms to identify and track moving objects through the servos on the pan-tilt base. A motor driver board is probably also needed between the computing module and the servos.
 
 ## Hardware Requirement
 * Computing Module: Raspberry Pi 3 Model B
