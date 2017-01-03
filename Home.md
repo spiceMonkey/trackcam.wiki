@@ -9,7 +9,7 @@ I am providing step-by-step guidelines on building a smart camera that can track
 
 ## Software Setup
 * Operating System: Raspbian Jessie (Kernel Version 4.4) is used in this project
-* Programming Language: Python 3.5
+* Programming Language: Python 3.4.2 (the default python3 that comes along with the Raspbian version I use)
 
 
 
